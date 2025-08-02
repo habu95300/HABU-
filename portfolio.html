@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - HABU.COM.IN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">HABU.COM.IN</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="owner.html" class="nav-link">Owner</a>
+                <a href="employees.html" class="nav-link">Employees</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="development.html" class="nav-link">Development</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Our Portfolio</h1>
+                <p class="page-subtitle">Explore our successful projects and see how we've helped businesses transform their digital presence and achieve remarkable growth.</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Filter -->
+        <section class="content-section">
+            <div class="container">
+                <div class="card" style="text-align: center;">
+                    <h2>Filter Projects</h2>
+                    <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+                        <button class="btn btn-primary filter-btn active" data-filter="all">All Projects</button>
+                        <button class="btn btn-secondary filter-btn" data-filter="web">Web Development</button>
+                        <button class="btn btn-secondary filter-btn" data-filter="ecommerce">E-commerce</button>
+                        <button class="btn btn-secondary filter-btn" data-filter="mobile">Mobile Apps</button>
+                        <button class="btn btn-secondary filter-btn" data-filter="cms">CMS Solutions</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="features-grid">
+                    <div class="feature-card portfolio-item" data-category="ecommerce">
+                        <div style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>TechMart E-commerce Platform</h3>
+                        <p>Complete e-commerce solution with advanced inventory management, payment integration, and analytics dashboard.</p>
+                        <div style="margin: 1rem 0;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">React</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">Node.js</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">MongoDB</span>
+                        </div>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                            <a href="#" class="btn btn-primary" style="flex: 1;">View Project</a>
+                            <a href="#" class="btn btn-secondary" style="flex: 1;">Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="feature-card portfolio-item" data-category="web">
+                        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <h3>MediCare Hospital Management</h3>
+                        <p>Comprehensive hospital management system with patient records, appointment scheduling, and billing integration.</p>
+                        <div style="margin: 1rem 0;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">Vue.js</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">Laravel</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">MySQL</span>
+                        </div>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                            <a href="#" class="btn btn-primary" style="flex: 1;">View Project</a>
+                            <a href="#" class="btn btn-secondary" style="flex: 1;">Case Study</a>
+                        </div>
+                    </div>
+                    <div class="feature-card portfolio-item" data-category="mobile">
+                        <div style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>FitTracker Mobile App</h3>
+                        <p>Cross-platform fitness tracking app with workout plans, nutrition tracking, and social features.</p>
+                        <div style="margin: 1rem 0;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">React Native</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">Firebase</span>
+                            <span style="background: var(--primary-color); color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; margin-right: 0.5rem;">Redux</span>
+                        </div>
+                        <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                            <a href="#" class="btn btn-primary" style="flex: 1;">View Project</a>
+                            <a href="#" class="btn btn-secondary" style="flex: 1;">App Store</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Projects -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">All Projects</h2>
+                <div class="services-grid">
+                    <div class="service-item portfolio-item" data-category="web">
+                        <div style="height: 150px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>EduLearn Platform</h3>
+                        <p>Online learning management system with course creation, student tracking, and assessment tools.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Angular</span>
+                        </div>
+                    </div>
+                    <div class="service-item portfolio-item" data-category="ecommerce">
+                        <div style="height: 150px; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>Fashion Hub Store</h3>
+                        <p>Multi-vendor fashion e-commerce platform with advanced filtering and recommendation engine.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Shopify</span>
+                        </div>
+                    </div>
+                    <div class="service-item portfolio-item" data-category="cms">
+                        <div style="height: 150px; background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3>NewsPortal CMS</h3>
+                        <p>Custom content management system for news organizations with editorial workflow and SEO optimization.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">WordPress</span>
+                        </div>
+                    </div>
+                    <div class="service-item portfolio-item" data-category="web">
+                        <div style="height: 150px; background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>RestaurantPro Management</h3>
+                        <p>Complete restaurant management solution with POS integration, inventory tracking, and customer analytics.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Django</span>
+                        </div>
+                    </div>
+                    <div class="service-item portfolio-item" data-category="mobile">
+                        <div style="height: 150px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>RideShare App</h3>
+                        <p>Uber-like ride-sharing application with real-time tracking, payment integration, and driver management.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">Flutter</span>
+                        </div>
+                    </div>
+                    <div class="service-item portfolio-item" data-category="web">
+                        <div style="height: 150px; background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time business analytics dashboard with data visualization and automated reporting features.</p>
+                        <div style="margin-top: 1rem;">
+                            <span style="background: var(--bg-secondary); padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Testimonials -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <blockquote style="font-style: italic; margin-bottom: 1rem; color: var(--text-secondary);">
+                            "HABU.COM.IN transformed our e-commerce business. The platform they built increased our sales by 300% in just 6 months."
+                        </blockquote>
+                        <div style="text-align: center;">
+                            <strong>Sarah Wilson</strong><br>
+                            <small style="color: var(--text-secondary);">CEO, TechMart</small>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <blockquote style="font-style: italic; margin-bottom: 1rem; color: var(--text-secondary);">
+                            "The hospital management system has streamlined our operations completely. Patient satisfaction has improved significantly."
+                        </blockquote>
+                        <div style="text-align: center;">
+                            <strong>Dr. Michael Chen</strong><br>
+                            <small style="color: var(--text-secondary);">Director, MediCare Hospital</small>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <blockquote style="font-style: italic; margin-bottom: 1rem; color: var(--text-secondary);">
+                            "The mobile app exceeded our expectations. User engagement increased by 250% and we've gained thousands of new users."
+                        </blockquote>
+                        <div style="text-align: center;">
+                            <strong>Jennifer Adams</strong><br>
+                            <small style="color: var(--text-secondary);">Founder, FitTracker</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Statistics -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Project Impact</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="counter" data-target="500">0</span>+
+                        </div>
+                        <h3>Projects Completed</h3>
+                        <p>Successfully delivered projects across various industries and business sizes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="counter" data-target="98">0</span>%
+                        </div>
+                        <h3>Client Satisfaction</h3>
+                        <p>Exceptional client satisfaction rate with long-term partnerships and referrals.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="counter" data-target="250">0</span>%
+                        </div>
+                        <h3>Average ROI Increase</h3>
+                        <p>Average return on investment increase for clients after project completion.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="counter" data-target="24">0</span>/7
+                        </div>
+                        <h3>Support Available</h3>
+                        <p>Round-the-clock support and maintenance for all delivered projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries We Serve -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Industries We Serve</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <i class="fas fa-shopping-bag"></i>
+                        <h3>E-commerce & Retail</h3>
+                        <p>Online stores, marketplaces, and retail management systems.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Healthcare</h3>
+                        <p>Hospital management, telemedicine, and patient portal solutions.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Education</h3>
+                        <p>Learning management systems, online courses, and educational tools.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Finance & Banking</h3>
+                        <p>Fintech solutions, payment systems, and financial dashboards.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Food & Hospitality</h3>
+                        <p>Restaurant management, food delivery, and booking systems.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-home"></i>
+                        <h3>Real Estate</h3>
+                        <p>Property management, listing platforms, and CRM solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Join Our Success Stories?</h2>
+                    <p>Let's discuss your project and create a solution that drives real business results.</p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                        <a href="services.html" class="btn btn-secondary" style="background: white; color: var(--primary-color);">View Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HABU.COM.IN</h3>
+                    <p>Your trusted partner for digital solutions and business growth.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="development.html">Web Development</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="employees.html">Our Team</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@habu.com.in</p>
+                    <p><i class="fas fa-phone"></i> +91 XXX XXX XXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HABU.COM.IN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Portfolio filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update active button
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active');
+                        b.classList.remove('btn-primary');
+                        b.classList.add('btn-secondary');
+                    });
+                    this.classList.add('active');
+                    this.classList.remove('btn-secondary');
+                    this.classList.add('btn-primary');
+
+                    // Filter items
+                    portfolioItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = '';
+                            item.style.opacity = '1';
+                        } else {
+                            item.style.display = 'none';
+                            item.style.opacity = '0';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

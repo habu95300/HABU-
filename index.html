@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Your Website - HABU.COM.IN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">HABU.COM.IN</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="owner.html" class="nav-link">Owner</a>
+                <a href="employees.html" class="nav-link">Employees</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="development.html" class="nav-link">Development</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Make Your Website Today</h1>
+                <p class="page-subtitle">Transform your business with a professional website. Get started in minutes with our streamlined process and expert guidance.</p>
+            </div>
+        </section>
+
+        <!-- Quick Start Process -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Get Your Website in 3 Simple Steps</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span style="font-size: 2rem; font-weight: bold;">1</span>
+                        </div>
+                        <h3>Choose Your Package</h3>
+                        <p>Select from our carefully crafted packages designed to meet different business needs and budgets.</p>
+                        <ul style="text-align: left; margin-top: 1rem;">
+                            <li>Starter Package - ₹25,000</li>
+                            <li>Professional Package - ₹75,000</li>
+                            <li>Enterprise Package - ₹1,50,000+</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span style="font-size: 2rem; font-weight: bold;">2</span>
+                        </div>
+                        <h3>Share Your Vision</h3>
+                        <p>Tell us about your business, goals, and preferences. We'll handle all the technical details.</p>
+                        <ul style="text-align: left; margin-top: 1rem;">
+                            <li>Business information</li>
+                            <li>Design preferences</li>
+                            <li>Required features</li>
+                            <li>Content and images</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span style="font-size: 2rem; font-weight: bold;">3</span>
+                        </div>
+                        <h3>Launch & Grow</h3>
+                        <p>We build, test, and launch your website. Then we help you grow your online presence.</p>
+                        <ul style="text-align: left; margin-top: 1rem;">
+                            <li>Professional development</li>
+                            <li>Quality testing</li>
+                            <li>SEO optimization</li>
+                            <li>Ongoing support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Website Builder Tool -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Website Requirements Calculator</h2>
+                <div class="card">
+                    <form id="websiteCalculator" style="max-width: 800px; margin: 0 auto;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div>
+                                <h3>Business Information</h3>
+                                <div style="margin-bottom: 1rem;">
+                                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Business Name *</label>
+                                    <input type="text" name="businessName" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                                </div>
+                                <div style="margin-bottom: 1rem;">
+                                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Industry *</label>
+                                    <select name="industry" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                                        <option value="">Select Industry</option>
+                                        <option value="retail">Retail & E-commerce</option>
+                                        <option value="healthcare">Healthcare</option>
+                                        <option value="education">Education</option>
+                                        <option value="finance">Finance & Banking</option>
+                                        <option value="hospitality">Hospitality & Food</option>
+                                        <option value="technology">Technology</option>
+                                        <option value="real-estate">Real Estate</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div style="margin-bottom: 1rem;">
+                                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Website Type *</label>
+                                    <select name="websiteType" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                                        <option value="">Select Type</option>
+                                        <option value="business">Business Website</option>
+                                        <option value="ecommerce">E-commerce Store</option>
+                                        <option value="portfolio">Portfolio</option>
+                                        <option value="blog">Blog/News</option>
+                                        <option value="booking">Booking System</option>
+                                        <option value="custom">Custom Application</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <h3>Website Features</h3>
+                                <div style="margin-bottom: 1rem;">
+                                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Number of Pages</label>
+                                    <select name="pageCount" style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                                        <option value="1-5">1-5 pages</option>
+                                        <option value="6-10">6-10 pages</option>
+                                        <option value="11-20">11-20 pages</option>
+                                        <option value="20+">20+ pages</option>
+                                    </select>
+                                </div>
+                                <div style="margin-bottom: 1rem;">
+                                    <label style="display: block; margin-bottom: 1rem; font-weight: 600;">Required Features (Check all that apply)</label>
+                                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="contact-form">
+                                            <span>Contact Form</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="online-store">
+                                            <span>Online Store</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="booking-system">
+                                            <span>Booking System</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="user-accounts">
+                                            <span>User Accounts</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="payment-gateway">
+                                            <span>Payment Gateway</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="blog">
+                                            <span>Blog Section</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="gallery">
+                                            <span>Photo Gallery</span>
+                                        </label>
+                                        <label style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <input type="checkbox" name="features" value="social-media">
+                                            <span>Social Media Integration</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Project Timeline</label>
+                            <select name="timeline" style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                                <option value="rush">Rush (1-2 weeks) - +50% cost</option>
+                                <option value="standard">Standard (3-4 weeks)</option>
+                                <option value="extended">Extended (5-8 weeks) - 10% discount</option>
+                            </select>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Additional Requirements</label>
+                            <textarea name="requirements" rows="3" placeholder="Describe any specific requirements, integrations, or features you need..." style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius); resize: vertical;"></textarea>
+                        </div>
+
+                        <button type="button" onclick="calculateCost()" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">Calculate Project Cost</button>
+                    </form>
+
+                    <div id="calculatorResult" style="margin-top: 2rem; padding: 2rem; background: var(--bg-primary); border-radius: var(--border-radius); display: none;">
+                        <h3>Estimated Project Cost</h3>
+                        <div id="costBreakdown"></div>
+                        <div style="margin-top: 2rem;">
+                            <a href="contact.html" class="btn btn-primary">Get Detailed Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Package Comparison -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Choose Your Perfect Package</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3 style="color: var(--primary-color);">Starter Package</h3>
+                        <div style="font-size: 2.5rem; font-weight: bold; margin: 1rem 0; color: var(--primary-color);">₹25,000</div>
+                        <p style="margin-bottom: 2rem;">Perfect for small businesses and startups looking to establish their online presence.</p>
+                        <ul style="text-align: left; margin-bottom: 2rem;">
+                            <li>✓ Up to 5 pages</li>
+                            <li>✓ Responsive design</li>
+                            <li>✓ Contact form</li>
+                            <li>✓ Basic SEO setup</li>
+                            <li>✓ Social media integration</li>
+                            <li>✓ 3 months support</li>
+                            <li>✓ Free SSL certificate</li>
+                            <li>✓ Google Analytics setup</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%;">Choose Starter</a>
+                    </div>
+
+                    <div class="feature-card" style="border: 3px solid var(--primary-color); position: relative;">
+                        <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--primary-color); color: white; padding: 8px 20px; border-radius: 20px; font-size: 0.9rem; font-weight: bold;">MOST POPULAR</div>
+                        <h3 style="color: var(--primary-color);">Professional Package</h3>
+                        <div style="font-size: 2.5rem; font-weight: bold; margin: 1rem 0; color: var(--primary-color);">₹75,000</div>
+                        <p style="margin-bottom: 2rem;">Ideal for growing businesses that need advanced features and functionality.</p>
+                        <ul style="text-align: left; margin-bottom: 2rem;">
+                            <li>✓ Up to 15 pages</li>
+                            <li>✓ Custom design</li>
+                            <li>✓ E-commerce capability</li>
+                            <li>✓ CMS integration</li>
+                            <li>✓ Advanced SEO</li>
+                            <li>✓ Payment gateway</li>
+                            <li>✓ Blog functionality</li>
+                            <li>✓ 6 months support</li>
+                            <li>✓ Performance optimization</li>
+                            <li>✓ Email marketing setup</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%;">Choose Professional</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3 style="color: var(--primary-color);">Enterprise Package</h3>
+                        <div style="font-size: 2.5rem; font-weight: bold; margin: 1rem 0; color: var(--primary-color);">₹1,50,000+</div>
+                        <p style="margin-bottom: 2rem;">Comprehensive solution for large businesses with complex requirements.</p>
+                        <ul style="text-align: left; margin-bottom: 2rem;">
+                            <li>✓ Unlimited pages</li>
+                            <li>✓ Custom web application</li>
+                            <li>✓ Advanced e-commerce</li>
+                            <li>✓ User management system</li>
+                            <li>✓ API integrations</li>
+                            <li>✓ Advanced analytics</li>
+                            <li>✓ Multi-language support</li>
+                            <li>✓ 12 months support</li>
+                            <li>✓ Dedicated project manager</li>
+                            <li>✓ Priority support</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%;">Choose Enterprise</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Success Stories</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-store"></i>
+                            </div>
+                        </div>
+                        <h3>Local Retail Store</h3>
+                        <p>"Our online sales increased by 400% within 3 months of launching our new website. The e-commerce features are exactly what we needed."</p>
+                        <div style="margin-top: 1rem;">
+                            <strong>Package:</strong> Professional<br>
+                            <strong>Timeline:</strong> 4 weeks<br>
+                            <strong>ROI:</strong> 400% increase in sales
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                        </div>
+                        <h3>Restaurant Chain</h3>
+                        <p>"The online ordering system has streamlined our operations. We now handle 3x more orders with the same staff."</p>
+                        <div style="margin-top: 1rem;">
+                            <strong>Package:</strong> Enterprise<br>
+                            <strong>Timeline:</strong> 8 weeks<br>
+                            <strong>ROI:</strong> 300% more orders
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div style="text-align: center; margin-bottom: 1rem;">
+                            <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                        </div>
+                        <h3>Consulting Firm</h3>
+                        <p>"The professional website helped us attract high-value clients. Our credibility increased significantly."</p>
+                        <div style="margin-top: 1rem;">
+                            <strong>Package:</strong> Starter<br>
+                            <strong>Timeline:</strong> 2 weeks<br>
+                            <strong>ROI:</strong> 250% more leads
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guarantees -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Our Guarantees</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>On-Time Delivery</h3>
+                        <p>We guarantee to deliver your project on time or provide a 10% discount on your next project.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Mobile Responsive</h3>
+                        <p>Your website will work perfectly on all devices - desktop, tablet, and mobile - guaranteed.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Security & Backup</h3>
+                        <p>We ensure your website is secure with SSL certificates and regular automated backups.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-headset"></i>
+                        <h3>Support Included</h3>
+                        <p>Free support and maintenance for the first 3-12 months depending on your package.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-search"></i>
+                        <h3>SEO Ready</h3>
+                        <p>Your website will be optimized for search engines from day one to help you get found online.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fas fa-smile"></i>
+                        <h3>100% Satisfaction</h3>
+                        <p>If you're not completely satisfied, we'll work with you until you are - no additional cost.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Make Your Website?</h2>
+                    <p>Join hundreds of satisfied customers who have transformed their business with a professional website.</p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                        <a href="tel:+91XXXXXXXXX" class="btn btn-secondary" style="background: white; color: var(--primary-color);">Call Now</a>
+                    </div>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.9;">Free consultation • No obligation quote • Quick response</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HABU.COM.IN</h3>
+                    <p>Your trusted partner for digital solutions and business growth.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="development.html">Web Development</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="employees.html">Our Team</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@habu.com.in</p>
+                    <p><i class="fas fa-phone"></i> +91 XXX XXX XXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HABU.COM.IN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function calculateCost() {
+            const form = document.getElementById('websiteCalculator');
+            const formData = new FormData(form);
+
+            let baseCost = 25000; // Starter package base
+            let features = formData.getAll('features');
+            let websiteType = formData.get('websiteType');
+            let pageCount = formData.get('pageCount');
+            let timeline = formData.get('timeline');
+
+            // Adjust base cost based on website type
+            switch(websiteType) {
+                case 'ecommerce':
+                    baseCost = 75000;
+                    break;
+                case 'custom':
+                    baseCost = 150000;
+                    break;
+                case 'booking':
+                    baseCost = 50000;
+                    break;
+            }
+
+            // Adjust for page count
+            switch(pageCount) {
+                case '6-10':
+                    baseCost += 10000;
+                    break;
+                case '11-20':
+                    baseCost += 25000;
+                    break;
+                case '20+':
+                    baseCost += 50000;
+                    break;
+            }
+
+            // Add feature costs
+            let featureCost = 0;
+            features.forEach(feature => {
+                switch(feature) {
+                    case 'online-store':
+                        featureCost += 30000;
+                        break;
+                    case 'booking-system':
+                        featureCost += 20000;
+                        break;
+                    case 'user-accounts':
+                        featureCost += 15000;
+                        break;
+                    case 'payment-gateway':
+                        featureCost += 10000;
+                        break;
+                    case 'blog':
+                        featureCost += 5000;
+                        break;
+                    default:
+                        featureCost += 2000;
+                }
+            });
+
+            let totalCost = baseCost + featureCost;
+
+            // Timeline adjustments
+            switch(timeline) {
+                case 'rush':
+                    totalCost *= 1.5;
+                    break;
+                case 'extended':
+                    totalCost *= 0.9;
+                    break;
+            }
+
+            // Display result
+            const resultDiv = document.getElementById('calculatorResult');
+            const breakdownDiv = document.getElementById('costBreakdown');
+
+            breakdownDiv.innerHTML = `
+                <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem;">
+                    <span>Base Package (${websiteType}):</span>
+                    <span>₹${baseCost.toLocaleString()}</span>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem;">
+                    <span>Additional Features:</span>
+                    <span>₹${featureCost.toLocaleString()}</span>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; margin-bottom: 1rem; padding-top: 1rem; border-top: 2px solid var(--border-color); font-weight: bold; font-size: 1.2rem;">
+                    <span>Estimated Total:</span>
+                    <span style="color: var(--primary-color);">₹${Math.round(totalCost).toLocaleString()}</span>
+                </div>
+                <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 1rem;">
+                    * This is an estimated cost. Final pricing may vary based on specific requirements and complexity.
+                </p>
+            `;
+
+            resultDiv.style.display = 'block';
+            resultDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - HABU.COM.IN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">HABU.COM.IN</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="owner.html" class="nav-link">Owner</a>
+                <a href="employees.html" class="nav-link">Employees</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="development.html" class="nav-link">Development</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">HABU Blog</h1>
+                <p class="page-subtitle">Stay updated with the latest trends, insights, and best practices in web development, digital marketing, and technology.</p>
+            </div>
+        </section>
+
+        <!-- Search and Categories -->
+        <section class="content-section">
+            <div class="container">
+                <div class="card">
+                    <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 300px;">
+                            <input type="search" placeholder="Search articles..." style="width: 100%; padding: 12px 20px; border: 2px solid var(--border-color); border-radius: var(--border-radius); font-size: 1rem;">
+                        </div>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <button class="btn btn-primary category-btn active" data-category="all">All Posts</button>
+                            <button class="btn btn-secondary category-btn" data-category="web-dev">Web Dev</button>
+                            <button class="btn btn-secondary category-btn" data-category="design">Design</button>
+                            <button class="btn btn-secondary category-btn" data-category="marketing">Marketing</button>
+                            <button class="btn btn-secondary category-btn" data-category="tech">Technology</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Article -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Featured Article</h2>
+                <div class="card">
+                    <div class="hero" style="margin-top: 0; padding: 40px 0;">
+                        <div class="hero-content">
+                            <div style="margin-bottom: 1rem;">
+                                <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Web Development</span>
+                                <span style="color: var(--text-secondary); margin-left: 1rem; font-size: 0.9rem;">
+                                    <i class="fas fa-calendar"></i> January 15, 2024
+                                </span>
+                            </div>
+                            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">The Future of Web Development: Trends to Watch in 2024</h2>
+                            <p class="hero-description">Explore the cutting-edge technologies and methodologies that are shaping the future of web development. From AI integration to progressive web apps, discover what's coming next.</p>
+                            <div style="display: flex; align-items: center; gap: 1rem; margin: 2rem 0;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <strong>John Smith</strong><br>
+                                    <small style="color: var(--text-secondary);">CEO & Founder</small>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary">Read Full Article</a>
+                        </div>
+                        <div class="hero-image">
+                            <div style="width: 400px; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Articles -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Recent Articles</h2>
+                <div class="features-grid">
+                    <div class="feature-card blog-post searchable" data-category="design">
+                        <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Design</span>
+                            <span style="color: var(--text-secondary); margin-left: 1rem; font-size: 0.9rem;">
+                                <i class="fas fa-calendar"></i> January 10, 2024
+                            </span>
+                        </div>
+                        <h3>10 UI/UX Design Principles Every Developer Should Know</h3>
+                        <p>Master the fundamental design principles that will make your web applications more intuitive and user-friendly.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.8rem;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <small>Sarah Johnson</small>
+                            </div>
+                            <a href="#" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card blog-post searchable" data-category="web-dev">
+                        <div style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Web Development</span>
+                            <span style="color: var(--text-secondary); margin-left: 1rem; font-size: 0.9rem;">
+                                <i class="fas fa-calendar"></i> January 8, 2024
+                            </span>
+                        </div>
+                        <h3>React 18 Features: A Complete Developer Guide</h3>
+                        <p>Explore the latest features in React 18 including concurrent rendering, automatic batching, and Suspense improvements.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.8rem;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <small>Alex Rodriguez</small>
+                            </div>
+                            <a href="#" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card blog-post searchable" data-category="marketing">
+                        <div style="height: 200px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Marketing</span>
+                            <span style="color: var(--text-secondary); margin-left: 1rem; font-size: 0.9rem;">
+                                <i class="fas fa-calendar"></i> January 5, 2024
+                            </span>
+                        </div>
+                        <h3>SEO Strategies That Actually Work in 2024</h3>
+                        <p>Discover proven SEO techniques and strategies that will help your website rank higher in search engine results.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; color: white; font-size: 0.8rem;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <small>Kevin Wilson</small>
+                            </div>
+                            <a href="#" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Blog Posts -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">All Blog Posts</h2>
+                <div class="services-grid">
+                    <div class="service-item blog-post searchable" data-category="tech">
+                        <div style="height: 150px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Technology</span>
+                        </div>
+                        <h3>AI Integration in Web Development</h3>
+                        <p>How artificial intelligence is revolutionizing the way we build and interact with web applications.</p>
+                        <small style="color: var(--text-secondary);">January 3, 2024 • 5 min read</small>
+                    </div>
+
+                    <div class="service-item blog-post searchable" data-category="web-dev">
+                        <div style="height: 150px; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Web Development</span>
+                        </div>
+                        <h3>Progressive Web Apps: The Complete Guide</h3>
+                        <p>Build fast, reliable, and engaging web applications that work offline and feel like native apps.</p>
+                        <small style="color: var(--text-secondary);">December 28, 2023 • 8 min read</small>
+                    </div>
+
+                    <div class="service-item blog-post searchable" data-category="design">
+                        <div style="height: 150px; background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-primary);">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Design</span>
+                        </div>
+                        <h3>Color Psychology in Web Design</h3>
+                        <p>Understanding how colors influence user behavior and conversion rates on your website.</p>
+                        <small style="color: var(--text-secondary);">December 25, 2023 • 6 min read</small>
+                    </div>
+
+                    <div class="service-item blog-post searchable" data-category="marketing">
+                        <div style="height: 150px; background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Marketing</span>
+                        </div>
+                        <h3>Content Marketing for Tech Companies</h3>
+                        <p>Effective content marketing strategies to attract and engage your target audience in the tech industry.</p>
+                        <small style="color: var(--text-secondary);">December 22, 2023 • 7 min read</small>
+                    </div>
+
+                    <div class="service-item blog-post searchable" data-category="web-dev">
+                        <div style="height: 150px; background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Web Development</span>
+                        </div>
+                        <h3>Database Optimization Best Practices</h3>
+                        <p>Improve your application performance with these proven database optimization techniques and strategies.</p>
+                        <small style="color: var(--text-secondary);">December 20, 2023 • 10 min read</small>
+                    </div>
+
+                    <div class="service-item blog-post searchable" data-category="tech">
+                        <div style="height: 150px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: var(--border-radius); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white;">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <span style="background: var(--primary-color); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">Technology</span>
+                        </div>
+                        <h3>Cloud Migration Strategies for Small Businesses</h3>
+                        <p>A comprehensive guide to migrating your business applications and data to the cloud safely and efficiently.</p>
+                        <small style="color: var(--text-secondary);">December 18, 2023 • 9 min read</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="content-section">
+            <div class="container">
+                <div class="card" style="text-align: center;">
+                    <h2>Stay Updated with Our Blog</h2>
+                    <p>Subscribe to our newsletter and never miss our latest articles, tutorials, and industry insights.</p>
+                    <form style="max-width: 400px; margin: 2rem auto; display: flex; gap: 1rem;">
+                        <input type="email" placeholder="Enter your email" required style="flex: 1; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--border-radius);">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Join 5,000+ developers and business owners who read our weekly newsletter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Tags -->
+        <section class="content-section" style="background: var(--bg-secondary);">
+            <div class="container">
+                <h2 class="section-title">Popular Tags</h2>
+                <div style="text-align: center;">
+                    <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                        <span style="background: var(--primary-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#WebDevelopment</span>
+                        <span style="background: var(--accent-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#React</span>
+                        <span style="background: var(--primary-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#JavaScript</span>
+                        <span style="background: var(--accent-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#UIDesign</span>
+                        <span style="background: var(--primary-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#SEO</span>
+                        <span style="background: var(--accent-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#DigitalMarketing</span>
+                        <span style="background: var(--primary-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#CloudComputing</span>
+                        <span style="background: var(--accent-color); color: white; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem;">#AI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Have a Topic Suggestion?</h2>
+                    <p>We'd love to hear what topics you'd like us to cover. Send us your suggestions and questions!</p>
+                    <a href="contact.html" class="btn btn-primary">Suggest a Topic</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HABU.COM.IN</h3>
+                    <p>Your trusted partner for digital solutions and business growth.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="development.html">Web Development</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="employees.html">Our Team</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@habu.com.in</p>
+                    <p><i class="fas fa-phone"></i> +91 XXX XXX XXXX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HABU.COM.IN. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Blog category filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const blogPosts = document.querySelectorAll('.blog-post');
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+
+                    // Update active button
+                    categoryBtns.forEach(b => {
+                        b.classList.remove('active');
+                        b.classList.remove('btn-primary');
+                        b.classList.add('btn-secondary');
+                    });
+                    this.classList.add('active');
+                    this.classList.remove('btn-secondary');
+                    this.classList.add('btn-primary');
+
+                    // Filter posts
+                    blogPosts.forEach(post => {
+                        if (category === 'all' || post.getAttribute('data-category') === category) {
+                            post.style.display = '';
+                            post.style.opacity = '1';
+                        } else {
+                            post.style.display = 'none';
+                            post.style.opacity = '0';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
