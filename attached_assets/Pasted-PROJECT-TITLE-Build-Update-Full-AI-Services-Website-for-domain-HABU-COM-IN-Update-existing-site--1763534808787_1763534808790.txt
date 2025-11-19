@@ -1,0 +1,222 @@
+PROJECT TITLE:
+Build & Update: Full AI Services Website for domain HABU.COM.IN
+Update existing site: https://ai-service-provider-7oi4.bolt.host/
+(Also reference previous working copy if needed: https://exjebd57mf2-live.yw.app/)
+
+PRIMARY OBJECTIVE (Do exactly):
+Create a modern, business-class, fully responsive, SEO-optimized, fast, conversion-oriented AI Services website for domain **habu.com.in**. Update the existing site(s) by replacing old contact details and email; add a secure Admin Edit Panel with full website editing capability, user auth with OTP and 2FA, and provide production-ready deliverables.
+
+MANDATORY GLOBAL REPLACEMENTS (apply site-wide)
+- Replace every contact number on the site with: **7877609190**
+  - Main Contact Number = 7877609190
+  - WhatsApp Number = 7877609190
+  - Help Desk Number (Primary) = 7877609190
+- Replace website admin/support email with: **Prakashswami21566@gmail.com**
+- Remove all previous/old phone numbers and emails from HTML, meta tags, structured data, assets, and backend configuration.
+
+DOMAIN RULE
+- Use ONLY domain **habu.com.in** (do NOT change or recommend another domain). When absolute URLs are needed, use `https://habu.com.in/`.
+
+ANALYZE EXISTING SITE
+1. Crawl and analyze https://ai-service-provider-7oi4.bolt.host/ (and https://exjebd57mf2-live.yw.app/ if needed).
+2. Produce a CHANGE LIST: list of files to be modified, added, or deleted (path + short reason).
+3. Provide a short, ordered plan of changes (bulleted steps).
+
+REQUIRED PAGES (create/update with full content in Hinglish — simple Hindi+English mix)
+- Home (Hero + tagline + summary + features + pricing preview + testimonials + contact form + WhatsApp chat button)
+- About Prakash (include About Me text below; clean stylish layout)
+- Services (Overview / main listing)
+- Individual Service Pages (one page per service listed below)
+- AI Automation Page (detailed)
+- AI Training & Support
+- Pricing Plans (3 plans + custom enterprise)
+- Contact Page (working form)
+- FAQ (common Qs in Hinglish)
+- Terms & Privacy Policy
+- Admin Edit Panel (protected)
+
+ABOUT ME (Add on About Page — exact Hinglish)
+“My name is Prakash, Age 26. I am an AI-trained professional who helps local companies and offices use AI for smarter, faster, and more accurate work. I provide complete AI support for office work, data management, document creation, software automation, and AI-powered business growth.”
+
+SERVICES TO INCLUDE (each with its own page & detailed Hinglish descriptions)
+1. AI Office Work Automation — Document writing, Reports, Email drafting, File organization, Office workflow automation.
+2. Microsoft Office AI Support — Excel sheets, Dashboards, PowerPoint, Word formatting, Auto-generated charts.
+3. Zoho & Microsoft Tools Setup — Zoho Books, Zoho CRM, Zoho People, Microsoft Teams, OneDrive automation, AI-based file management.
+4. Data Conversion Services — Image→Text, Photo→Excel, PDF→Word, Video→Notes, Audio→Text, Scanned document clean-up.
+5. AI Training for Local Businesses — Basic AI tools, Office productivity AI, WhatsApp automation, Email automation, Staff training sessions.
+6. Custom AI Dashboard Setup — Office, School, Coaching centre, Sales/CRM, Accounting dashboards.
+7. Content Creation Using AI — Posters, Social creatives, Brochures, Flyers, Product descriptions.
+8. Smart Data Processing — Raw data→Excel, Excel→Reports, Data cleaning/formatting, Smart analysis.
+
+HOME PAGE MUST INCLUDE
+- Hero banner (AI-generated image) + tagline exactly:
+  “Smart AI Services for Every Local Business – By Prakash (26)”
+- Short 2–3 line summaries for top services
+- “Why choose us” (3–5 Hinglish bullets)
+- Benefits of AI for small/local businesses (Hinglish bullets)
+- Pricing preview (small table with CTA)
+- 3 AI-generated testimonials (Hinglish)
+- Contact form (functional)
+- Floating WhatsApp button linking to `https://wa.me/7877609190?text=Hello%20Prakash%2C%20I%20want%20AI%20services`
+- CTAs: “Get Quote”, “Book Free Call”, “Contact Now”
+
+DESIGN & UI REQUIREMENTS
+- Color theme: White + Blue + Black
+- Modern corporate look, rounded corners, smooth micro-animations
+- Clean fonts (system + webfont fallback), good contrast & accessibility
+- High-quality AI images (store in /assets/images with webp versions)
+- SVG icons for each service
+- Mobile-first responsive design
+- Lazy load images, optimize assets for speed
+
+SEO & TECHNICAL REQUIREMENTS
+- Page-specific SEO TITLE and META DESCRIPTION for every page (include recommended keywords)
+- Open Graph tags, Twitter Card tags
+- JSON-LD Organization schema (use habu.com.in and Prakash as founder)
+- sitemap.xml and robots.txt
+- Relative internal links; absolute links only for domain `https://habu.com.in/`
+- Critical CSS inline; defer non-critical JS; minify CSS/JS; use modern build (rollup/webpack/vite) or provide simple static optimized output
+- Provide server-side rendered option or static HTML (choose based on current site stack). If dynamic features needed (Admin), provide Node.js (Express) and PHP examples.
+
+CONTACT FORM & NOTIFICATIONS
+- Working contact form: server-side handling (Node.js + Express + simple PHP alternative). Store submissions to both:
+  - server-side JSON/CSV file and
+  - send email notification to admin email: Prakashswami21566@gmail.com
+- Include sample saved submission file in deliverables
+- Validate inputs on client and server
+- Include reCAPTCHA v2 / hCaptcha optional integration notes
+
+WHATSAPP & EMAIL
+- WhatsApp floating button as above
+- All email notifications sent from configurable SMTP (provide instructions to set up with Gmail SMTP or SendGrid). Use placeholders in config.
+
+ADMIN EDIT PANEL (critical)
+- Page Name: **Admin Edit Panel**
+- Access: Only whitelist admin (see below)
+- Features:
+  - Full Website Editing Access (WYSIWYG/Markdown + raw HTML editor)
+  - Add / Remove / Update Text content site-wide
+  - Change Phone Numbers & Emails (global replace UI)
+  - Upload / Replace Images and assets
+  - Add New Pages & Modify Existing Pages (create, edit, delete)
+  - Control Header / Footer settings, menu items
+  - Edit SEO: meta title, description, OG tags per page
+  - View form submissions and export CSV
+  - Manage Testimonials, Pricing Plans, FAQs
+  - Versioning: save previous snapshots (at least last 5)
+- Implementation suggestions:
+  - Lightweight backend API (Node.js + Express + SQLite) OR PHP + MySQL option (provide both)
+  - Files stored in organized folders; changes reflected in site immediately (or after admin “Publish”)
+  - Admin UI must be secure, responsive, and simple to use
+
+AUTHENTICATION & SECURITY
+- Login / Logout:
+  - Single admin user (username + strong password). Use placeholder credentials:
+    ADMIN_USERNAME = `prakash_admin`
+    ADMIN_PASSWORD = `CHANGE_ME_NOW!`
+  - Logout button and redirect to Home after logout
+- Forgot Password:
+  - Implement OTP-based password reset using both:
+    - SMS OTP to **7877609190**, and
+    - Email OTP to **Prakashswami21566@gmail.com**
+  - OTP expiry: 5 minutes; rate-limit attempts; log attempts
+- 2-Step Verification (2FA):
+  - Optional: TOTP (Google Authenticator) or SMS+Email confirmation. Implement SMS/Email OTP 2FA using same contact options.
+- Whitelist Admin Access:
+  - Admin panel accessible only from accounts that are whitelisted/registered as admin. Provide UI to manage whitelist (only admin can edit)
+- Security Best Practices:
+  - Hash passwords (bcrypt) and store securely
+  - Protect admin routes with middleware
+  - Use HTTPS only (force HTTPS)
+  - Implement CSRF protection for forms
+  - Sanitize inputs to prevent XSS / SQLi
+  - Provide suggestions for production secrets management (env vars)
+
+AUTH FLOW SUMMARY
+- Login → 2FA OTP (SMS or Email) if enabled → Access Admin Edit Panel
+- Logout → redirect to home
+- Forgot password → request OTP via SMS/Email → verify → allow set new password
+
+CONTENT LANGUAGE & TONE
+- All visible page copy must be in simple Hinglish (mix of Hindi+English). Short paragraphs, clear CTAs.
+- Provide English fallback or a language switcher if desired (optional).
+- Give FAQ answers in Hinglish.
+
+PRICING PLANS
+- Provide three plans: Basic / Standard / Premium (table + features)
+- Each plan: price (INR), features, delivery time, support hours, CTA “Buy / Contact”
+- Include Custom Enterprise plan contact form
+
+IMAGES & ASSETS
+- Generate AI-style hero banners and service images; place in /assets/images with webp + fallback png.
+- Provide SVG icons for all services.
+- Include alt text and captions (in Hinglish).
+
+TESTIMONIALS
+- Create 3 short AI-generated testimonials in Hinglish and UI to manage them from Admin Panel.
+
+DELIVERABLES (What you must RETURN)
+- Production-ready site code in a ZIP file (complete folder structure).
+- A separate ZIP with nodejs-backend (or php) for Admin + contact form server code.
+- Diff summary: list of files added/modified/deleted (short).
+- sitemap.xml, robots.txt.
+- SEO metadata for each page in CSV/JSON.
+- All image assets (webp/png/svg).
+- README.md with deployment steps and env var placeholders.
+- Hosting + domain setup guide specifically for **habu.com.in** (Netlify/Vercel and cPanel examples).
+- Testing checklist with acceptance criteria and sample saved form submission file.
+- Admin credentials placeholders and instructions to change them immediately.
+
+HOSTING + DOMAIN SETUP GUIDE (must include)
+- Step-by-step to deploy on Netlify / Vercel (static) and cPanel (shared hosting) including:
+  - How to upload files
+  - Example DNS records for habu.com.in:
+    - For Netlify: CNAME `www` → `your-site.netlify.app` and A record root to Netlify IP if needed OR use Netlify DNS instructions
+    - For cPanel: A record `@` → hosting server IP, CNAME `www` → `@`
+  - How to add MX records for emails if needed (example)
+  - How to enable HTTPS (Let’s Encrypt / automatic)
+  - How to configure SMTP for outgoing emails (Gmail SMTP / SendGrid examples)
+- Exact DNS examples (copy-paste templates).
+
+ACCEPTANCE CRITERIA / TESTING CHECKLIST
+- All phone numbers and emails replaced everywhere.
+- Admin Login + Logout works.
+- Forgot password OTP via SMS & Email works (show sample logs).
+- 2FA can be enabled and verified.
+- Admin Edit Panel can edit pages, images, and global settings.
+- Contact form stores submission server-side + sends email to Prakashswami21566@gmail.com
+- WhatsApp button opens chat to +91-7877609190 with prefilled message.
+- All pages have meta title & meta description.
+- Site responsive (mobile + desktop)
+- Provide Lighthouse score summary (best effort).
+- Deliver ZIP and README.
+
+IMPLEMENTATION NOTES (developer/AI — do not pause for confirmations)
+- Analyze current site and produce the file-change list first.
+- If any decision is ambiguous, choose the most professional business style and proceed (Hinglish tone).
+- Provide both Node.js (Express + SQLite) and PHP options for backend; include instructions which to use.
+- Keep code modular, commented, and production-ready.
+- Replace placeholders `{WHATSAPP_NUMBER}` with `7877609190` before final deliverable unless instructed otherwise.
+
+SECURITY & PRIVACY
+- Do not include any real production API keys in the deliverable. Use env vars and a sample `.env.example`.
+- Advise owner to rotate credentials after first login and to enforce strong password policy.
+
+ADMIN CREDENTIAL SUGGESTION (placeholders — change immediately after first login)
+- username: `prakash_admin`
+- password: `PleaseChange@7877`
+- admin email: `Prakashswami21566@gmail.com`
+- admin phone: `+91 7877609190`
+
+FINAL DELIVERY FORMAT
+- One ZIP: `habu_site_production.zip` (site + assets)
+- One ZIP: `habu_admin_backend.zip` (backend code for admin + form)
+- SEO CSV: `habu_seo_meta.csv`
+- README + Hosting Guide: `README_AND_DEPLOY.md`
+- Diff Summary: `CHANGELOG_diff.txt`
+- Provide direct downloadable links (if using an AI that can attach files) or make repo and give git clone URL.
+
+TONE & LANGUAGE for content
+- Professional, friendly, local-business oriented Hinglish (examples: “Hum aapke office ka AI partner — fast, sasta aur reliable.” “Book karo free consultation — sirf ek click.”)
+
+IMPORTANT: DO NOT CHANGE DOMAIN; DO NOT leave any old contact/email references; do not pause for approvals — implement and return deliverables.
